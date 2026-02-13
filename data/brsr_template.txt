@@ -1,0 +1,36 @@
+================================================================================
+BUSINESS RESPONSIBILITY AND SUSTAINABILITY REPORT
+Principle 6: Environment
+================================================================================
+
+Company Name: {company_name}
+Reporting Period: FY {year}
+Generated: {date}
+
+SECTION A: GREENHOUSE GAS EMISSIONS
+================================================================================
+
+Total GHG Emissions: {total_emissions} tCO2e
+
+Scope Breakdown:
+- Scope 1 (Direct emissions): {scope1} tCO2e ({scope1_pct}%)
+- Scope 2 (Purchased electricity): {scope2} tCO2e ({scope2_pct}%)
+- Scope 3 (Value chain): {scope3} tCO2e ({scope3_pct}%)
+
+SECTION B: EMISSION INTENSITY
+================================================================================
+
+Emission Intensity per Revenue: {intensity_revenue} tCO2e/₹ Crore
+Emission Intensity per Employee: {intensity_employee} tCO2e/employee
+
+SECTION C: METHODOLOGY
+================================================================================
+
+Emission factors used: IPCC 2006 Guidelines, GHG Protocol Corporate Standard
+Calculation tool: CarbonSync v1.0 (Open-source)
+Reporting boundary: {boundary}
+Assurance: {assurance_status}
+
+================================================================================
+END OF REPORT
+================================================================================
