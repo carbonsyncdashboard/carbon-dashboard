@@ -11,7 +11,7 @@ New Features in v3.0:
 - Data quality scoring
 - User-friendly documentation
 
-Author: Your Research Project
+Author: Dr. Renu Sankhla
 Version: 3.0 - Production Ready with Enhancements
 Date: February 2026
 """
