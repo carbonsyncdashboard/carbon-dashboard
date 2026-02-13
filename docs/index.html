@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CarbonSync - Open-Source Carbon Tracking</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Inter', -apple-system, sans-serif;
+            background: linear-gradient(135deg, #F5F1E8 0%, #B4D4E1 100%);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        .container {
+            max-width: 800px;
+            background: white;
+            border-radius: 16px;
+            padding: 48px;
+            box-shadow: 0 8px 32px rgba(168, 196, 164, 0.2);
+            text-align: center;
+        }
+        h1 {
+            font-size: 48px;
+            color: #6B7280;
+            margin-bottom: 16px;
+        }
+        .tagline {
+            font-size: 20px;
+            color: #6B7280;
+            margin-bottom: 32px;
+        }
+        .btn {
+            display: inline-block;
+            background: #A8C4A4;
+            color: white;
+            padding: 16px 32px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            margin: 8px;
+            transition: all 0.3s;
+        }
+        .btn:hover {
+            background: #98B494;
+            transform: translateY(-2px);
+        }
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 24px;
+            margin-top: 48px;
+        }
+        .feature {
+            padding: 24px;
+            background: #F5F1E8;
+            border-radius: 12px;
+        }
+        .feature h3 {
+            color: #A8C4A4;
+            margin-bottom: 8px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🌿 CarbonSync</h1>
+        <p class="tagline">Sync your costs with carbon. Track sustainability with confidence.</p>
+        
+        <div>
+            <a href="https://github.com/YOUR-USERNAME/carbonsync" class="btn">View on GitHub</a>
+            <a href="https://colab.research.google.com/github/YOUR-USERNAME/carbonsync/blob/main/notebooks/CarbonSync_Dashboard.ipynb" class="btn">Try in Colab</a>
+        </div>
+        
+        <div class="features">
+            <div class="feature">
+                <h3>🆓 Free Forever</h3>
+                <p>Open-source, no hidden costs</p>
+            </div>
+            <div class="feature">
+                <h3>⚡ 90% Faster</h3>
+                <p>Automated vs manual tracking</p>
+            </div>
+            <div class="feature">
+                <h3>📊 BRSR Compliant</h3>
+                <p>Indian regulatory ready</p>
+            </div>
+            <div class="feature">
+                <h3>🌍 Global Standards</h3>
+                <p>IPCC & GHG Protocol</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
