@@ -22,7 +22,7 @@
   <img src="https://img.shields.io/badge/python-3.8+-blue.svg" alt="Python Version"/>
   <img src="https://img.shields.io/badge/license-MIT-green.svg" alt="License"/>
   <img src="https://img.shields.io/badge/status-active-success.svg" alt="Status"/>
-  <img src="https://img.shields.io/github/stars/YOUR-USERNAME/carbonsync?style=social" alt="Stars"/>
+  <img src="https://img.shields.io/github/stars/carbonsyncdashboard/carbonsync?style=social" alt="Stars"/>
 </p>
 
 ---
@@ -75,13 +75,13 @@
 
 **Option 1: Google Colab (Recommended)**
 
-Click here to open in Colab: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR-USERNAME/carbonsync/blob/main/CarbonSync_Dashboard.ipynb)
+Click here to open in Colab: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/carbonsyncdashboard/carbonsync/blob/main/CarbonSync_Dashboard.ipynb)
 
 **Option 2: Local Installation**
 
 ```bash
 # Clone the repository
-git clone https://github.com/YOUR-USERNAME/carbonsync.git
+git clone https://github.com/carbonsyncdashboard/carbonsync.git
 cd carbonsync
 
 # Install dependencies
@@ -122,7 +122,7 @@ This loads pre-populated data from 20 Indian corporations to demonstrate all fea
 
 **Step 1: Clone Repository**
 ```bash
-git clone https://github.com/YOUR-USERNAME/carbonsync.git
+git clone https://github.com/carbonsyncdashboard/carbonsync.git
 cd carbonsync
 ```
 
@@ -376,7 +376,7 @@ Please read [CONTRIBUTING.md](CONTRIBUTING.md) for detailed guidelines.
 
 ```bash
 # Clone your fork
-git clone https://github.com/YOUR-USERNAME/carbonsync.git
+git clone https://github.com/carbonsyncdashboard/carbonsync.git
 
 # Install development dependencies
 pip install -r requirements-dev.txt
@@ -395,9 +395,9 @@ black carbonsync.py
 
 Found a bug or have an idea for a new feature?
 
-- **Bug Reports**: [Open an issue](https://github.com/YOUR-USERNAME/carbonsync/issues/new?template=bug_report.md)
-- **Feature Requests**: [Open an issue](https://github.com/YOUR-USERNAME/carbonsync/issues/new?template=feature_request.md)
-- **Questions**: [Start a discussion](https://github.com/YOUR-USERNAME/carbonsync/discussions)
+- **Bug Reports**: [Open an issue](https://github.com/carbonsyncdashboard/carbonsync/issues/new?template=bug_report.md)
+- **Feature Requests**: [Open an issue](https://github.com/carbonsyncdashboard/carbonsync/issues/new?template=feature_request.md)
+- **Questions**: [Start a discussion](https://github.com/carbonsyncdashboard/carbonsync/discussions)
 
 ---
 
@@ -457,15 +457,15 @@ furnished to do so, subject to the following conditions:
 
 **Get Help:**
 - 📖 [Documentation](docs/)
-- 💬 [Discussions](https://github.com/YOUR-USERNAME/carbonsync/discussions)
-- 🐛 [Issue Tracker](https://github.com/YOUR-USERNAME/carbonsync/issues)
+- 💬 [Discussions](https://github.com/carbonsyncdashboard/carbonsync/discussions)
+- 🐛 [Issue Tracker](https://github.com/carbonsyncdashboard/carbonsync/issues)
 - ✉️ Email: support@carbonsync.org
 
 ---
 
 ## 🌟 Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=YOUR-USERNAME/carbonsync&type=Date)](https://star-history.com/#YOUR-USERNAME/carbonsync&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=carbonsyncdashboard/carbonsync&type=Date)](https://star-history.com/#carbonsyncdashboard/carbonsync&Date)
 
 ---
 
