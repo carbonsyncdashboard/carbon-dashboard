@@ -1,0 +1,23 @@
+{
+  "primary": {
+    "sage_green": "#A8C4A4",
+    "sky_blue": "#B4D4E1",
+    "warm_cream": "#F5F1E8"
+  },
+  "accent": {
+    "muted_coral": "#E8B4A4",
+    "pale_lavender": "#C4B8D4"
+  },
+  "neutral": {
+    "soft_charcoal": "#6B7280",
+    "white": "#FFFFFF"
+  },
+  "data_viz": [
+    "#A8C4A4",
+    "#94B8C8",
+    "#E8C4A4",
+    "#B8D4C4",
+    "#C4B8D4",
+    "#D4C4A4"
+  ]
+}
