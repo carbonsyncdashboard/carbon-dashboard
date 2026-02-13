@@ -1,0 +1,33 @@
+{
+  "electricity": {
+    "factor": 0.82,
+    "unit": "kgCO2e/kWh",
+    "scope": 2,
+    "source": "CEA India 2023",
+    "region": "India"
+  },
+  "diesel": {
+    "factor": 2.68,
+    "unit": "kgCO2e/liter",
+    "scope": 1,
+    "source": "IPCC 2006"
+  },
+  "petrol": {
+    "factor": 2.31,
+    "unit": "kgCO2e/liter",
+    "scope": 1,
+    "source": "IPCC 2006"
+  },
+  "natural_gas": {
+    "factor": 2.0,
+    "unit": "kgCO2e/m3",
+    "scope": 1,
+    "source": "GHG Protocol"
+  },
+  "lpg": {
+    "factor": 1.51,
+    "unit": "kgCO2e/kg",
+    "scope": 1,
+    "source": "IPCC 2006"
+  }
+}
