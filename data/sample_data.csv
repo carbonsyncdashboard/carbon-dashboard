@@ -1,0 +1,51 @@
+Date,Cost Center,Activity Type,Quantity,Unit,Cost
+2024-01-15,Manufacturing,Electricity,1500,kWh,12000
+2024-01-15,Manufacturing,Diesel,200,liters,18000
+2024-01-16,Transport,Diesel,150,liters,13500
+2024-01-16,Office,Electricity,500,kWh,4000
+2024-01-17,Manufacturing,Natural Gas,300,m3,6000
+2024-01-17,Office,Paper,50,kg,2500
+2024-01-18,Transport,Petrol,100,liters,9500
+2024-01-18,Manufacturing,Electricity,1600,kWh,12800
+2024-01-19,Office,Electricity,450,kWh,3600
+2024-01-19,Manufacturing,LPG,80,kg,6400
+2024-01-20,Transport,Diesel,180,liters,16200
+2024-01-20,Manufacturing,Electricity,1550,kWh,12400
+2024-01-22,Manufacturing,Diesel,220,liters,19800
+2024-01-22,Office,Electricity,480,kWh,3840
+2024-01-23,Transport,Diesel,160,liters,14400
+2024-01-23,Manufacturing,Natural Gas,320,m3,6400
+2024-01-24,Manufacturing,Electricity,1580,kWh,12640
+2024-01-24,Office,Paper,45,kg,2250
+2024-01-25,Transport,Petrol,110,liters,10450
+2024-01-25,Manufacturing,Electricity,1620,kWh,12960
+2024-01-26,Manufacturing,Diesel,210,liters,18900
+2024-01-26,Office,Electricity,470,kWh,3760
+2024-01-27,Transport,Diesel,170,liters,15300
+2024-01-27,Manufacturing,LPG,85,kg,6800
+2024-01-29,Manufacturing,Electricity,1590,kWh,12720
+2024-01-29,Office,Electricity,490,kWh,3920
+2024-01-30,Manufacturing,Natural Gas,310,m3,6200
+2024-01-30,Transport,Diesel,190,liters,17100
+2024-01-31,Manufacturing,Electricity,1610,kWh,12880
+2024-01-31,Office,Paper,55,kg,2750
+2024-02-01,Manufacturing,Diesel,205,liters,18450
+2024-02-01,Transport,Petrol,105,liters,9975
+2024-02-02,Manufacturing,Electricity,1570,kWh,12560
+2024-02-02,Office,Electricity,460,kWh,3680
+2024-02-03,Transport,Diesel,175,liters,15750
+2024-02-03,Manufacturing,Natural Gas,315,m3,6300
+2024-02-05,Manufacturing,Electricity,1600,kWh,12800
+2024-02-05,Office,Electricity,485,kWh,3880
+2024-02-06,Manufacturing,LPG,90,kg,7200
+2024-02-06,Transport,Diesel,165,liters,14850
+2024-02-07,Manufacturing,Electricity,1585,kWh,12680
+2024-02-07,Office,Paper,48,kg,2400
+2024-02-08,Transport,Petrol,115,liters,10925
+2024-02-08,Manufacturing,Diesel,215,liters,19350
+2024-02-09,Manufacturing,Electricity,1595,kWh,12760
+2024-02-09,Office,Electricity,475,kWh,3800
+2024-02-10,Transport,Diesel,185,liters,16650
+2024-02-10,Manufacturing,Natural Gas,325,m3,6500
+2024-02-12,Manufacturing,Electricity,1605,kWh,12840
+2024-02-12,Office,Electricity,495,kWh,3960
