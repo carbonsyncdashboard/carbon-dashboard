@@ -75,7 +75,7 @@
 
 **Option 1: Google Colab (Recommended)**
 
-Click here to open in Colab: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/carbonsyncdashboard/carbonsync/blob/main/CarbonSync_Dashboard.ipynb)
+Click here to open in Colab: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/carbonsyncdashboard/carbonsync/blob/main/notebooks/CarbonSync_Dashboard.ipynb)
 
 **Option 2: Local Installation**
 
@@ -450,10 +450,8 @@ furnished to do so, subject to the following conditions:
 
 ## 📞 Contact & Support
 
-**Project Maintainer:** [Your Name]  
-**Email:** [your.email@example.com]  
-**Website:** [carbonsync.org](https://carbonsync.org)  
-**Twitter:** [@carbonsync](https://twitter.com/carbonsync)
+**Project Maintainer:** [Dr. Renu Sankhala]  
+**Email:** [renusisodiya31march@gmail.com]  
 
 **Get Help:**
 - 📖 [Documentation](docs/)
